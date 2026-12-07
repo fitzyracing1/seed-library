@@ -5,3 +5,7 @@ __pycache__/
 data/
 .pytest_cache/
 *.egg-info/
+# large generated catalogs (rebuild with benchmarks/build_catalogs.py)
+catalogs/*L4096.json
+catalogs/block_winners_block32.json
+catalogs/block_winners_block64.json

@@ -1,0 +1,1806 @@
+{
+ "format": "seed-library-catalog",
+ "version": 1,
+ "block": 32,
+ "meta": {
+  "kind": "learned",
+  "algorithm": "sign-invariant spherical k-means",
+  "seed": 0,
+  "iters": 40
+ },
+ "entries": [
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "CzbcLvgxdzLHLQAnzbKcNMSxT7PRr3OoZ7Juq7U0yK4Krf4pG6rCMXe0SrOzsvemJq58M2EvvjCpr/ixBDEaqA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "OrTqsJSwH7c3KMAzFq8wKjsr0bUJqa0uqCmoMeAvcbTppf+2GS1qquCu4jNWq6ilz6jXqv2ndi1HFG2xf68eLg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hax7NU6eM7BRMCQxNC+oMN4uLTCsNAW06C09tEItNTW3Lx6v2jRpo5amDS9aLYEoaaaOtRIdVCFnMjCvoTE3NA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "RDHHHaGwM66qseczz7R3LrmuM7dNKwUzwiwZtAw0UjHRKmAy9C2Zrekdrqk2qUK0dqvRIRKhDjDGMpW116nhpQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "aS9ULhKeoa/ypFGzCyuCsJ0ey7WxpE0ssqwDMistiya9My22Qq1ENvYy0qxGpTqze63otaqlYSPUJJCt/60/NA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "qbHDsZgr07V9ruGzPqe/qUK2JKxGrVKssC5MLGkfBTBtJF6x2jCctdcnJjIWsqU0PjGnH0SzwLKIsKWwQaWEMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "OSlEqg+tp6bDMxaxS7C3rpooOjYZsSIi/jTrpbKlXDLyNqsvYrVSrdOwTSHxLiczTq00rcUyD64/MkWtFTHTLw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "/qDktCYvmbHGJXcoTjBQMLeyijJHNCkjja+/LOAxVbUaLPSVCK7Hs7G0Jq8dsliqT7FGsVwyerLftKusjLPALA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "w60NMAkjmiwUsZQzODDZLw6ytiaNt9gvwCICtFm01CbvteOsCDH9sA8woi2CNJmjtLFEr3YqRLAvKTSxPy0hMw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "LDRprKIwMDEwr7KqNi+ytRsujjB/tckx4LK+sHgpBbbXsdeyriwIs3qz/a2kqXgoOC+XKlqp+qsusc0yhTKXJg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "2y6dsDWrRS3OJrWxKCykK/e0YCueKkIvGLBjtfYwODL/snOtPK+WqpmvgC7GNEW0SbYRMcAZsTZHKFyaMyIvIg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "cjNlos0vgalGqDWpAS4IM/42VbUZNESj1TKCLyY0nrEsK3WbMiqIqnMviy6xL44vaLAkr5k09rCZMmap9zNXsg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "TDY/sqUj1TSRpHcuFzLIsGEtvjArNoo1zyHptVOx765EpB0xp62VJOsxBiRxsVQuZDCOsIErJ6Rwrkmt+Cx2ow==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "wzCyrsUzlK8qNIoxH7LxNOGzeS2eLWEwmSdbMCMpADKOm3AkETbyrESwIquRMX4vC7ISLI+w/JykJg2soLdQrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "CDPcJxCwUqynr94wAC6EMQMxyy3cMJ2utLRBsK6ydTA8rnK0+zLLpTyvzS6KLIa06y76NKg0RTHSoWAqPbJytQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ISxfK/i0eKwTNDW2za5gtUO3qCZRsHSwZSTyI3AqcCvuM/EtxzKPM0emSK9VrfIoUqhWLogverIMrYyvzDALHA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "T7PnrdgyWSSuIX81JDBcsLOtCClXst+whixesnQw2yqntUWzn7NtKW0vKDbZsLSoe6/krpO0HLOBrZmfoy9XKg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "VzRLMhypPzVIKL0w7ajULDKttSnCLqGwfzKas3mwXCjoMMstiDBjLes0ZzYsMegasixPsJEwwizkNLUzFbPcnA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ayY7tCQuIqwmsDQ1CK9Pr5uzXrFrMZ4uF6qSNJc0+615rkkt/6+yrWetgrQYMvswuB65LD80ja6UKyY2UTLFrA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "LrDYsMuqhjGvMSMv3S43M0iwvqposaWqW63Rt0OwGrB7J1OokLEENVMxYKd1LJE0BbAxLfwwYLZ9Kp2oHa/RsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "pq38tNiqU6qSsMyloq5NrWGo+rSYs+mtIi4XtMy006SbsE20B66yNaCuiyTHNMavlTA0s4AkmjPbMQKwzJ5jqw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "EajyMwqs7C7VsZMaATK9MkwyLrTRLIugfq/FtHqv7LBPtV2tuLRlMeQl3C8jto6wuJm/LGUvHK7Jq9Ux+rF8Mg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "x6XiL9OuhjEdKHyygKayswMf4DTEsZQm77U7Mqavz60/tDssczB/M/gs/y9mttGguaFMMSglcih8LZ0yJDXErA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hDI9tBq0yaUPsMOx+bdts6qppap0lcooXzDostcuma03qFqeU65Nr0Mq5bB+K7mtpyqKo6ywqC/DMXS22K5hNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "E7VaMguuWCkxsKs02C5nsyKycKhrMu4wErN5LNawpqonKkGg86yisC02c7ClLK+st61SNKivw7UaMogw5CrxrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "cKnMsrww4LOYs3+y0S8utHkztqUcMUum9rFrM0MnjLCdsOikKDeXrB6xjS5HsIMUQizxLH0qzjJQNlCjzijPqw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "4qZat68wgLHBqMKxCDFKrn+xJjAIrIyXeDLCuOWo2LK6sMutQqoErPWt6qqfLTOM1y4zHeiyaLHrpeExPST3oQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "R6k0K1Y05qqAr2MsiLH9rAI3QrRBMN8iWiqHsTg0OzjHKwOsyixUMLkFqByILIme65cZNAo0havsKkCvay+7Kw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "8LUZrKGqGbKJMO+0GzM2LX+piDNqLH6urTAjrheob6xdJiA0EqzUqPkadzQcMp22NbDosCswqDSCq7avvC5wLg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "JzBftXAvmrMWokwvDbVgNGAoljDIMigrD7MbsCmvv621M4Wv1DGLszaxOS5pNH4wEC9xpKAri7JLsryz7a1sqQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "nLaAM+qlV6yFraAuc61lKM8YgTSDLWknaC7PMR8ywLECtPGvhx6IsZE04TAarLimjC5vsXopbrSNqiQ0jDObNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "jrR3s9eyqyhTr0AzxjXPoHWlTqQbtYGeITBMMrusKS2XNv8uETFrstqvHLMWsEIu/zHssBEfCK0Gh7qmuTLgrA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "sa8QL9ouVTAptgszYCqvsG2pBSZyLletXyw0NCiqBrdTLoOhvC/6K5gxULFaMLauzjRsqMe0hKhIKnOzSC1YtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "iiJtqsWpda/KKHyxPShJLVqtOS4CLlslODAmsLisxTVGMBw6EDDNK0amzJbmsbashzAULPYxWiX1LsGq9qcQLw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ybGaLpWury+bs6iuYDRFtCy4qah7rVMgGTLgrU8vyqYRLderoDWfKt8tTTSwH0eca675qSuydzApstQq4TJlLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "+SzsMQ+v2SQxLlMrbTCzKO0pNTIiqTI0TjEHrYkqWLPDNKStGjLUK5WxGy1JLj24y7UgqdWgyS+8MlMoZbJTsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "5zIgsKWztJoMsf0zO7BAJOi0eTDNs3GuiCFrtI8u+LH/Lu+v6TKjNcawxi/WreqwzTNhtM+ooCLVp0gycqc/sQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "FS5XNWcwQK3NLewzGqgcsEGwHrKNMpCqBLXQKCasGbIwEQGy6S8Nr+23Hi8IMImuCCmAsagudzSmJ8qxsa4pMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "azCuMFYz0y0Zr1Ss0S7/M1YzYrCRsCKtDzdftKgw3p7aL42vc7KkMaw0s6N0LUAvH6R3NJolLq/iqrmz3yx/Mw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "RKs+sPO0LrICr6YveS+XMv21WLYgMCuo4zAHtRUzbDO8qtkqCzETqxkyvR3noMIoLi5zsY2s4LJFr1oxOaqKMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "XLToLUK2TixYMR4y8jC9KvWxUq8rLYMwniHhLd6vba4xtliwm6mdNAuodrNfMGUtFa3Grb8oeCoCt7yu46r/KQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ubMbEzKwYa85pg0s6bK6tJerb7DNrAaxQbBHuFMu9S1op2EsDJ+7Lg64Pa1mKZqsmbQwLu6toyb2KMyhQSKoLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "1yjMs4mmu61JMWqxQjNhJrGv0Sx1r8GwgLHBK5ExeS5ntuMgXjAKNvUy1bEjrBWxuzC1sQoxhLM3qE8wsjTZsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "YDTEr2SwR65JGPWtbLMMHzCw/6CKqSWkYiv+MRuuBbGZtAkrjbenLkKzDrGPsks0trMRq4q0ELB4KKEW57JGrw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "460xrSg0pqUesk4k0zAhrOSzk7jmJBywai6sKj40AzCOsWawyB+hsPWyF7AAsWgx1Cn9q+awGqups4grfiktNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "7zWAs+Msgqz7rduzdrT5IC81uawZLVquEzGisK0r4zEhrbUxYC0jth2vtLHzqya0oCmTqxw0GKPPsvuuQqt6IQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "6SgGLHwhQCz2LZswCDWUtruuZaGvMeso66G4rImxG7KVKLGyOqQxMVKyDTgkNfAwA7EnocmdBbLUKqwsRC9WqQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "TzSqLmCo7zDCte2z3jRKuPqpGp5rLheetiugMfUmOS6+KCurTJtFs9Se8qzaLeEvfK8Ts88rVbDtr3StXLKsMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "FbYvNfO07DZMK/ktMSSorx+WTDGyqgczzptaJsIqwjBSLvoxEa0rsqky6q8NMBGwQyljMGowQq99tGeuvygLsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ZzCMrxOv6DF9Kxauu6NfLLcu9DAmqMckDCudJqGebTBUMPkgeTh5qyy0JzCHLmc036lwLhk2bTJZHWAw8jQ9sQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ca1GLhC11CzjrYatzCogrr2bVi4hNHIyIrAUK9G0W7PRNHStEpytLlavaK0trRQqUDB3LyC1ULY9tfowTi6dpA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "mjEoJq+xx6seLVszC7UsGmEs9qMYn4eqs7eTssQw6i7Qrt+sbaiusR00CbNsNNQxcCUVLHWst7QPNMCggSj7sA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "c7BCpM+zXzc1JJS4A7GGMcyqzCJiMTAe2iESHauwNrBOqpqw+i90nAKpwi6ULYkvKTFiLTkusK1xJ1C1H7DQLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "VzSpnyE2cqiupHUxPilHpl4wnS9hK4ywpq8QqjA0wDCGLVsnuKQbtlCsTitkLdYyTq1sM3EtLi0vMq60vyqStg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "QTGEsGOlmq6RJqwpfS6WrKazDDWlL223sa8iNF4eHrRlsL+yk7Hjo/ouCyQFtE8t0TJ5LwYvU6hFsm60QLGYkQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "uC9LMIC0yy7nLfKs3qn8tEAvWi31sherKLAENAsqtS8knzMxtDRsKhE1m6zFtOOkz7Hgrf2n+zVsJaWwcjAKtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "V68xs4m3WygQpYwxwDENNdC0yq24MnGtpi6CJIMwBzC6LGe05TFkMSwuFTQcJh8oBqp2rNsolq17KmOqu7I2tA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "xJ6/rqq0KbDYMWwwTTOBLLwv7TLTr0ewPTNdL2CuXrREJnYh5zHhrHCgJK/9LB+1sbH9ocMwKa/uH0Y3JK+5tA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "SrHbLGs1ra9msCCrpyaRtbUwFChAL4otHTHeMUm1eKxRsQKkbzA6tLcxG7H7rHezQ6x7I5m00zAiryE0aLMTqA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "dbIJs/cvfy7Ds3S3sSEBrQuuOquaLWAtDDWAtMewOS1mMfm0gSlHqimyrqm0K0+Xa7AaMA2zPTTWrLept6jeMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "2baiLU21HB+fsSeknDA8qwqoV7EUKh0fHzD8LoMxxbDDp3QwJrbyMbqnWzPGquWgEbX7ozi0IDPFrdooW7EWMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "FjQXMqagYzGdMjez1igXMMoygamprAo11y9QM2OwkqRuMWsjkC8xrPksW7A1tTo2r7AMMB2mazSgLCGwh7Kerw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "rLB3MmiupDE/r1wwBrWVLusvhaajoHo1GTPvLA2ujrBWKgss5yYjMziwhy53sYosDDjMo1Ksa587rbYtA7SRtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "GrD2NL+vv7GoMV6q4C8asvkvpy3TLQ8dPLI9Ma4yo6Q7sEswAjBCsACxRjC5rx22YLNsrQGynjA5MzkzibHwNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "gzIIoisw97AwNBkw4y27JX6W5yxfLLywKzLgqws0FzNnKZiwcbJFMessjDT7s4ucSi4QOK8pjixArNssizO0sw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "5rPLr96xBTV9tEe1gyTgq5et9rTMqbCWrSkLjNwwiq/GsFy3XS3EJ5cyALUYLMuwZCpAr6SRIixOLe8qXCx4Lw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hzDSMfItobIbrC0tgzNBspM1jLWsMrS1fDCqMqutK7D+MJKrtDQnLT6pBSxmqbAqiLEKrVa1Dq+inY4mLqU/pA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "GZ6esKAtm64dMwM0nCn7JGmyUK1jI8u1FLc+qxQlCajZsGauZLOfMYOhxy3ns1kvsrHmqtA0IRpFMYIhDDHSNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "oLZ5Mhmy8Cv/oo+v/jGrIvsv1i/iMhem/bM2rbCqMy7ss4Ky2DRCsia0PDQHsKWpYisWsA40Wa6nq3uttjKHKw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ES2EMVyxQC9LMxcyZzSpNGGxwrQbLRYyKavDsuKryrPnLBi1SSg0MhWqCrNys9GmW7CfL8UxMCzBIBkqibRPpw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hqRcrY6tswFvL5myEahJnho03DLZMLa4vBCOMvavm7I9Iy0mR64Br/a09a2gNJCgjCMisE8yWLOpr64umiE4Kg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "sywir8uw8JsUMEoxqzDMM6A15zDXLE0uV60LLFefPLVnLw6sUrTrphetTy3yt3MtIq+FMAgueTCIKo011660KQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "MTDPML4liCsCr+Qw5LNSKQY0yKP1reExxSppskkqsSumt3Yv2bMVr7I0v6oHNqetwzMbsEicUDEBsGasDB1FMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "gTVZFZOcfKj8sSQww6qVtYkuqDfHILqu4i5OtsauWCGYJiiqdCgWMVmgHxwMsbksnLPFMiMxG6fOMbMn87COsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "SzAzrkWr/rGJMoY1Ji+zKVWreadrrYcx9hViEFgwvTBbIGgrZTHwLY+yvzDgJSmhEi8FqTktC65MuW2zzrLWrA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "x6/NL60xcS1GNFwyPirOLyQj86ibLda2/iGeqsogFa53L0cc4i51MGo2Ny3bNDsx1bRdL9UlbzBaMi4imq3/tA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "DTU9NXKwjbQfofMz/SeyNGWnm6azMJAmISkUMFI0KbXxqZ4vPamKrRsuHbM9K5QwoS1+MbyykC8Es48xNiqIMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "qCpStv6j8a6RrJYoPTacK08vfZ1ZrdIpk66/LjgqqTUZsMMopC4CMC2yczS6LJa16KgZMWqtpzIZNTowHiZTrw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "2i39JFAdA7TcGjwkLSw1Np+skqyNsh2xZJdhpNgqkDDIrGUwpi+Rro6w27jjMJMwsy2UNLQm5TCPJpCr/7Ersg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "UTEoqAawETKxNCMuMDSlGxAmuC6gM2qwwydutXQtcR3jJjs09q5sIDWsXTF4MjIaW6bPrm+3R7RnNAaqHyjTrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "EzJINXUs9K6StAy0Y6m6MH8porcoICuiRLJGLjoqUC+KrxEo7aScsIKmNK0QtDyzibH5L/ayvSx+q5KyV7QGoA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "wDF5sS0z7rA4MHGlIiwwNAipzzS4KLsuWKWIrHQwWrCGLUktUKY4Lo4iUDPqsNExE7PlKt+X87GnKtm3ajNNNQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "KSQ3sewpt7IEMAYuV7DzH5UpPLDboBA0Xqx1JsctzLGEtrKwIK4ys+GtQLZAs8IqJzRvM+GvOTTzs5gshi2yrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Di5lrYkloqYrrQ2ysa9fNUGxkacatFyywK5xsFwZQrH/tC81CTNPKB2wkC2EtBi1k7KZsuEuRa14qF2w3a32sQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "GrPVMrkzpaPsp48uM7G3NCExyir2KkKynjPcNN+iL67TKBGwfCEAsAsqqjGvKdEynTI9MvyzIbSptJ6xF6dtsw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "QS8xNSujkK+NK6GrNrMcNICrcqwtsXYxG7AHrriuCbbmse+vN7MiqVqc4zS7tBsugq55L0WoNLbyrFawtyZOrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "AzBBNEYqKbK+sCIlG7PJNGYmcbGkMF01bTQNq1qyUrPzLzQvobY+sSsyP7Ejowqx8qbsrRSfuy9MsK2lmbB8Ig==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ubNkNWClPy/rMn4wsC31MQav6CJqsXArQ7QTK7Wt4aqRsuasqCrtop6wVS7ctVyxajCiqk+3PrNQrsalg7HhLg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "0Cz6LA6zDC/6s84wPrUgLzAsWzF3MPsuZLQ8LnIwYi2mtPswXzBpMqwovi9crQK0k7W1K/Yz5jBfKxKyyLL3pQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "S6d+Myy1qq8UL22vfbJ+sLwtBrbWsRKyxzJxNYsxlaNMMc4yDyIFtNkuWy6btP4tRDNroMGsrKRGKy2vXi3vIQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "9iFZEgYmoxwAMrky0TU4sDgqSzBcIm6zl7DhJFoyNbA4s5qxRSwtp8Q0DzJpsKs0567bJkA0jbDKNWkvHLGHsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "WLSHLy+1DCqvMvo1Vy4ZrrkqTSUQrpYpU627KDi03C2PLTkvnTQOKgaqXy0NpMk1GatzpV+0IrTOsKCsK7QZMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hCtNsEKpmzcWNGutLLG6rnQyXbIZoawsOLHhLXwtqCO5KnQtNTbNLDgwsDU9MNgs+i7rsDWtQSx5LI+ZWrR4sw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "E6/PpwWoUK5tIkaxHaoXMCqxubRppxKz+bXarVmwtrZuqjatA7HKqN8dLadfKX2kZTPhsyopDbX4NQIu+DAgHw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "052mrHiy4y+utWyzpzVHIygw8TRBLjWsGrOPMKmyBDHap5uwyjHEskkidyspMC0sJTRMrKQmFjZLsMkoAK6yKA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "gqiUrkQxmzabsEUuOLHis4YsNDBRquwvvS2sKb03JqrWLLkcWjK7LXQ1iS2+rOewpqCXK3oooS3dNLwtbS61sw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "fSg3Mz0prrCXtfIwpi9dqh+0Yy4YN+a0aKd0MBi0ITRVpEesZ6RHMJepBirQLjItaDL3sraopDFyMRYxNanVMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "FieqsEwnMSbUIZsw4LJ/tYGxFRrMskO0tqtxMLUuDrTUKWmvOifcsSGvWCyTLvuxii5TtwWpITTnqaa0biHmsw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "lK2DsRqwMLHnKTesTKwYLPAo6DQUMgse0zFvq2u2LTBWMUgx3DMPtYuymKXwKZqvOSNMLDM1sCgGnbYzEjQ2Mw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "IS1PrqA23ql7K3cwA64/MJyu/DBEJNoypyjVMAki6rJxsX6tgjgTJfie9i3GqyyzD7B1rUOrHa90M+0ggzE1tA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "NbLWME4tOrE9qdUoqbGVKegw1y3yMQk4MjSVrhOq37brsPoqYy+ZFOizYS/IrZcpvLMeL5wysCbOJAmwarAkrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "pLBCIoKxV6z9Kz6yerQQMmct/LW5rsc0gS/9tI0twjBRtEWtD7PCsTCZGLQMqD0v1aYFsiwsGbOMMHuuvbECrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "kS1dsNCjArEhrM+qgKVDLwAoerV4Nngq8ahJp7aytSkhtC2yYjOOqLq12TFPLXgsOLRZL4kpQKnaMi6y77QsJA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "3K0rrmmqICxBoUus+bNQMXMzO64AMQet46g5Lngs+qsMMU0ziKyxNfAcJStytO4uBK4qtV0vK68EN/azVTT4pw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ka3rLj6z37PONIwxQ7AJIpssZCYFMQsy+jD9tAo0ICyRLYQeBy6VrW4xjazuMAYz9TAYM2atBSCfJy2wfrSTtg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "eDKcr0uvci0ZMzayFjHGJXoxqDILrE4uzbIWsg20zbQTHpIyhjJrsvokAaqnM8wwAi/OskU2qDFmL7OspK38rw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "jS1tGIGUezKwrFExGbTuMW6vGCYFMOizly4jtd2muTZwMosoqao+LbmxKa3xNEYrlq2yLGaoNDY2MScziq1LFA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "sSgvuJY03Z/6J9qy3K5uJQghjyrmMScoRih0NnsozzCitICv8LLpsvGt36u4rWmvfa7WrEgqQKtQNAAm97FBLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "V6vzMfkwi68GMlm2dimgNEmcHzAAt68zXSj4rQaqQbSLr0qxXq7+rtCviqQ3rf0jETKvshWwaKY5NQAqBycdLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "T7EOJu2yWDVuLp4mNrYqqdErli+ytD6vhqWKKQSz/jFksBmrRK79LSyvajMHtFAxfrGEMMYrf7JbMfGs0bJztA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "dbTfNPMod65WtSUrJTXjLb8u/7MpsUMe9y0DMA6zEKQgsgEqpptHrFwufqwQMH+gpCL2NMez7LA8tDIzaCqZMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "kq91Is0tIDQDsKYw6LDMrCAqlrVWsI+4fTMANbAxWi9/KT+smTCCLpSxVigNnSqxCjD1HwIwwa3kKycxZi02rg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "QKhmMQkydrBoKNstsjBGIUKvGqzkrCq1trhqLIIydKz+KW6nT6yZtFEzX6kRMtumVbF2slAuz6ycMW4imKQJtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "9K2osK8qiK2eKwkyeiwVKAeyCDAjLDSlRzEzsCwwGqQZMMQuirWBqvEtuCwbNz41QjUnMAczTSjXLLe0+bK0Lw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "vStJMX8v2K2SoO6suC9StPqzfCcqrcA0mSscOFU0iTVirKkwByyPMmwfFLInL1ajqK5+Lggy5SnUMOKqTTHLKg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "3LDBqnagtxwApmslmzDxr6GyVTQ1tcCtijH9rCc0rbGWLAWwk6DhIyY0RTi7MqSr8TFaqn2wSq9qLTshUrTEpw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "CLOVLXk0IazHMeqw2KU6s3+xnSviNsgyWqYtMaav/LCZtCOtGDDtqn+s7LLdrfWxuzQItO4tj6gqpT2y1SPmsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "8rAotmka6C4gNP2j+62etEwumrDvttGsPbV+rQSwOp0nKE+hXaJfMjMhM6brKJoqZSxxM600FDJpLPKsIjS5ng==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "MDO7NAmtTLaQL4u27iyrouEqHCJsMYIuPzaLLGIsPDMRMs4sGqz5MF2vgjDnpe6yCLCyKFojpCWMNF+rEqs0qw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "JLOCLu2tZTDYLr0qM6TpNHOuvrKVqK2xJytWsmayrq4XtTS0ETDrKsoxdDTqsMKovitBJIorWjavMw8qPLIUMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "xzD9s3IpbLM+s9wt0bSHLZusnTSuKoitYKcdMQ6y2q7OHYgxr6fqrlcj9q9eqeqwp6p3Nv4wULBAMlQ0FTUjsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "YSsAqLikWrYztpcxl6rUsV2yw60WrW8tsTK4t4uxjbPrLzysuzGlpj2tJK1yrOwqe7MsrNeua7Etp9OuzyyrrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Sip6qh8z7bFPMD8ugS7QLBa2/y+ir1ikjrRAsNSugSvbqJamtrEFKDIfIbB1rMivyjC4uLszz6xoqxSxvLFQrw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "aLASL5mtZLE9sHu0jqyqrwcn+bFqtfepTy5isTgz7p3Js/wvPy3hKoA2jTE2qW+vzKvtNAc0czE6mv2w4rHGMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "nC4ZJ+4rfzDANNS0b7VBrUEzLyuDL68xHbFWqjgoQK4YsyWsdjEBLlqyZi++qYGowDQzNMu0DaoVNEsoADTFIw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "cTMjMxSzkbV7NEg0FrWErKcsCa1GsF4y0a19LvysN6qSJpUv+bSpsZMuWrGrnZMh66+4sA2wPxyRteInRTAnnA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "+7Eos8uzKSs6LVAq+S9JMLcwqy6kNAcvgzGms7ihPTABM7Wq5az7roqtbLjQq0etkrCBrAywxq6SMISyMTRRKQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "/jF7tDC0CDIhNPMkjTSMNMqzE6YQmi0uA7ZjMOCuCTC6MAuzTDAFK7uyDazvLCslbTWlIZuqoS36sD2nryX0pA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ezYmrya0TCvlNTGygaS5LPUsX6UWq3I0Haw6M/yxZ6n0r6qm0LJ8MGix/Cl2pnkuCqmBMCqzILFBsK+thjPutA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "6JTYtOex/a/ToTuxuSG+teKuJDSYNSauM6wwL2mtnSj/tMkqKbPMKRohG6o9MW0wv65+KCGsvi6TrtszibS/tA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "DbNcNLuvgzcktBgxkbBDrjUpRCs9p80wbLF1sEQ0T6xDqtmxLbPoMRuzCKo3L86w5S47rJ8vOSwqtI2yt67lrA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "+Cs+JaI0ozAcLXWtUbS1rsoykrMONMqyqCwasb4xZbMCqB20CiMHNAGsV7WaneCwoqwEoceykC0pqrKy8C98NA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "DrC4sJMt3SlIMo6rTzBcNUGxXzEJNFMojTMHtNCUtipXsfUtXDJqrDgyK68SLCGyqyYJto4v87IJqaOr/DPxNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "brMYLXA0/y3SM+IprSo6snit3SXnrrUoKrFrMxM3sizGp4ykybNyM6o0AjKar9Q0n55YsRAs9ivEKpCxebKppQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "jquyKK6xOKnGtSoyiy3er26yV7J/sDA3tLFrso0wDjSnL7mtcrJNK/Comy63MMky5KXBrDimjDDRqsApIbRGtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "KC0osHU1S7NksKYzhpaNMQWx2K4Aoxo0+LG9tF8xdjMspfmy3q5HrjezEK3qMOAvJjELrfovEC2LMD4zIbU6Kg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "crVkLZUxPLSBpAqqEzPVs901AqizsWayNKYEtsov9bC5NOOzUKlMsVIizy69qVonX7EFLJOpZquCJ+gtEq6bsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "1LKYMMkpEC9PMqSzSzEptKIrrrE2riErXLCoKyorGbHvtE6syKgjsCIwCrfXJvY1yh9GsBotmzK1LOWxfrPFKQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "azJjHliuVaQLtHWwcLPzLK0smy5rsgAmgiXWpgYwR7UzNe8uRCjYM9ovQTPEs3Qs2Cp1LIsysK8lLbS18LOYsw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ezBhrMuq+apjLbKs1DTJqNmRobCcJfgujSRsrlQzTC+Qtua0DbDKNBEw7aY7M0quLjDhMSGwwzA2NGS0bLQtog==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "F68psT81zCzcKpKseLBgKVq2NLOVrM40iDT3sN8xO6yxJ1C2e6sWtPIqBC70r/ysjC0LrXUzzKU4KX8PvDKWpg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Op11NLKeWqxqNa2zZ7GhreUxMTJSNUi0ljAbJCuxTTJ0qPCtGCWNLKYrzbQXMAyrGzZKnzep9q0ts7CxISgxKw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "LrBZMFQmJbKKr6i1MbTztQ2tPrWTqFAeL6nNqAUwq6wgte2x2SRQoMEzaqmCqZCz1K+vqvks86+ss2MqXzPzMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "+LKANSyrvy8CtDykiaqprogoay4oph2wCiwKsYKr+zT7pnwtiK4mrzGz6jisKFah3ajEMgMx0jAEKwYpTa1GMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hYcgqhEvuaWcslKwZDEPrhouCDRIM8I01LC5ohYrL66wsEMw1C5/JpQy8rQFtLcsASqmpKM1ELFNqGaxFzM2tg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "qjGAq7KzCTXwrgItkzKmMcQsMbB/NUQrOLa+LJKpWLXIJ2SoSqRmsEQx3DR5KVinJrAxKOQryBe2L4qsXDU4rQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "wC2lrnSkeyZTKaQsT7AxKBYmu7AptcSykzY1NMsxTjO8MUEkJKsis/Iy7S13Kx42eRhmtX4hFS1kE/8rYLLjLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "lrTdLewyZjMesiUxTqaZtOkm+DA2tY0vsjAXMV80IaCgMXenOqfkL64nqjADtGqqQLABsN6xdyNTteiyeC5JMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "SyxBLFA1mzUwNJ01fi3EMbUqBTB4hBinf7G0s9awDDBAsEgX7ifnqwo0sTFvLT8tyCTGMWG0PDH1sKMy6LKSqA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "gim4MROuRzFYrYmpADZdMVajlS2ysQsw6jCJp3AxiixRtYM0xaxnL7UoSbRcpekKXjKksG+tpbV6MEe0y7JasQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Oi9yJTSw1TH3MEmzqzC2M+mc/jJtrPwvwbPjLIeoUqsYK5wsCLP6N+QgzTNQqHW0bBzLsBu0GC9wsvewniICMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "AizzJoIzAq8QtBmnO6gcLsQQNjWpsI2ydDJDtpquC7Plrw6o4B0IM1EwnSlCMWszQLKkrnyvtiz/KuoyCjDPNQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "GjKzsBGvKi2Us200Wp4RrwuyCaYQNJi0e6sIH422uC5ltA0rfrBeK1opbDLhLdc1vibALD2mpjAOs8Wx3q6hLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Z6WDrwKtL6/9Ke209io6NrG1Yi/INe2lKK6Gtf4ewCjwLnus9ClyLSyy3KmIrSMwJq3TK2e05TEhtRopqCYypQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "9DI9MHyw+S7AsS00qzD6sl203LPVrUC0l7TDrBswsSvcLxkjjLCiMU6yBDBUnGq2B7QnL7wfBaUSMGgxQZ54rg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "iTXnNOwk5q4Itu2wKK2FMU4sjq45L/Kjh6wsJ/Asj595Lhstha+DsMmxuix/LiEzULfuLRGlki9Atc4i3axTsg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ea6PpdeyUKOZKngoc6xRNMgoYSo0spSu7a6LMBU0CTQgsmUqfbVaqSyy/7AutYQw3AvwMmo0P7G3NTswOq2zqg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "eqbBqi8uCqI7MACrZ6yFqKUvSLX/q7cyfSvPJoMxQ629sAkxaat4rfopNy6DKYKy0ivFLickVqgYujsxOqwBLg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "9C9+rngtkCzbsPixY69fMr0xuzEpLHsyOjGDraYm0qomsIIl47WcsKYr/qnGLa+t/a/AM964LjBOshmplyzNqQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "UTAxsyCutjJYtFesXyyIMVSps7Bxsu20cat7rIUvcDMCqYW0K7E2L0Ky5i8Pmr0noyKAqc+zyjW/JyG1gLBpMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "5i6cteWoJy9XrcWyTDL0MHEvqjJHN+iokiyLNRAsFqr7LiCu1zJ7LQWzUK0UJvcg0iz6LLIw46wtsmuwWzVIKw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "JyWNNDcukrSnLZAwHizxr1s2V6iasX2pM7AXNT+z0rBFMVsuOKg1KyIxuLDHrHYtCqqAqkQn8jNdIBIwJTQSNg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "jTF+tNax3awjrmquQLTcrhs1aKCNMgot1rU5K0S19aweMSkxSCvlNqGoFyyFKyMgDDHPoFwy9SivLVosLTC6LA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "BiLsMGywO7NqF3MrkbTZJne1VzDXL30wQTCoJRewb6V4LpeoAjEkLeq1PjV4rqyyii6mtCOuxChZMJS0M6watA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "GrBML94137CQK0O0oq0cL4IvnpzdsMGiUTGUsx8viKdRL4gwTTZVKQMwADNqsA0wTCimsJgvRTNWMD6tzLZnqg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "rK+EtRmmfSnkoGetKzJ+NrIuWzTZMICyXqIaLU4yqCvqKCEqZLNerjszDLMLsf6xbitCtbgopaEVtTGhOKuGrw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "zSU7KA0xkazRqW6z6rHNNcizxS4pJZS0KzO0Mxc0/J+JMo8hM66iINAp0KoxLQI346+wMdOufrE1MqCqLTK+pw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "k7DBtbUsQa1ytrCxoK0ANB2xwLSSr3qy7CwNLSmxTzH4L8ar2yxGIAUxTrPPKDizprGespAvgCwmsN2sFjLnMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "AjAiMWMvrB4WsXy0SijvsFqs7q9BKsk3mzDNsXytIZucMT4yP7J5td8wgDQPtecxjKDkrAOttK+pjFwox6XdrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "yLGMNCo0pzI3r9mwybUEKCIszbQ5sP+sQjAHrPyudq8eJpwm56w6rz4waTHjsf2fWzR5NnIqBZDpMpqyUa4yrA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "BrFKqYIv5jKJqJaxLa5hMI211R9YtKSwCLTBMYEp8x2KNBYy9jWqM4ky1LPwp/MwBjOsKAqwBCuGqYSxhZz/KA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "EKnkKbGvhbP+MHkwCjE0sLSxUbAItNQu46JFM5WlUawXMRApiDRlKYGnkaQMps+tR63vrw8upikxudYwACQFNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Ky6XMSQt1ChjtjGxnzDlMXG0fqn9sl2t9DCkpvusQbTjp6gu2rGSKcEeYyg+tKwnHbT6LfSynDVpszsnZbJMsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "uC9TtlIyySyDL9ewyzDWsGIxCC72MY2xljDJsmasObLyMbY2US5HK26wizCtsKY1FC6iKGuskzP5pEKuv575qg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "A60fmoQ16zRfKDIzoiCMKnyeXa5XMFIi8qyFr9AkbjV5JcoxujVXqwkpKjOYDg0ej6v4rS0dPjXdtCMtrzSMMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "JybONZGwe7AmsmOyxikttxIuwy3TqJohrDAnK2gzybHRMnEwsbEjH2i0DC+4MDWwYTJKNAUs/K4Vr8kvYLJQqA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "VLRJLfIy37C2Ls0rdq1mkQqvDDTsr1SuFy4XsKyrsy+KtjKlpjXmIGAxmqhrLLK0obKLNCQpj6XNNMEyZyc1Lg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "AKjBs/Saki3ttoCwcysKtOMyKTL2sTq0nTMHreqtEq/Br6ilmjJorfyxIjJ/tBKlt6alLjUuLqjbpfWzXTPnMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "2ig/rQIcYqfdM0EvSbaaMEEutanKNFMvaCWCrdIwtLHjtY+uD7WcqiK0XjBrsUqq7TLstPuvQKyTrPsw9JyJrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "JDEytOSxNzQJseOynrBzsPEy1iv/LN+xmDY8sYAwxDIZsfwwgbRKMKgpHS99qt4p6K+4sCMtvDMYKwUxGbBQsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "hLfSrBIx0rL8JugwYyUlsS+tFbJeHhwzC67hMIKrdB7yKM449LA8rmucuLPpCUCsUjLwrUkv66ZyqCysyRo9nQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "HCEhsWYqubS5Lu2R/6xlK24u0rXOLXcz8bXGKW4q3q7mKFqy6jO7JcYwlCwTtMOnUDBytJWwCy1oskI0NTSILQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "KSt6KIUqyTGlsDy0E6ATtI+yL68snA+p5jFHsTYupSjoqEgf7jHEMFQrqqtMJDqt2LeesRY0grCBsgg1erNisw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "n7KPsjey2jQJtQufhS6WtqKxMzRrMbaqVLBtIwSwcKgCMhMgXaWkMguzyyx3JmWuXCWCrhQs6bT4KZ+xHpx3Mw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "f6kzNLCyVDiEq2exyKL3HZKxDaGcmhykGiWhqFMc/KeRNRysHa0CMgMnCjBtLgKh7DfGLsmwjKhKpT2wFy2AsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ljBkrYKzHbAYLU6kwjWELb+wmiyFmNcyD7CUNDg2jywQJEyzDzD5n460zjCCMagvfqQoLImmjDGkMIM1h7B4sA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "rTEEsOsx06xkqzwwcaO+rrOuNarOM0atRbQmsZWmOjNqsJoqKzSjtMSxFa3KM261xqgIJzYvcjJtNn8y8pilLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "SajZLJcpfbASrCCxQa55LSSjtjgaJTOwf7LVtASx8LFNrdUx+DSZrE4wx6PSsJo0vSwBrN+v2aQbMVKvgTF2Lg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "HC9dM1UwGzCbqC64QTJGJTUx9q6JMlO0l6laHTuxf6j1rPS02DFOM14y0iQHNTapRrGVJSKlb6B9LwysZLHjqQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "KilxMj2y8baDsv8uG6hzMsyruy14rWawATCDMl6sq6yAtUKyHLRLNdgv8SadEIcvN7H7qWgsUiSDqTko/zBKtQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "o6nRtmmprzH7rygtNLGisv2nODRGMK4zdzSsMEuvVzBENJwu6LEDqfQp0CHAMCiyzjSmsBOyRK35LDypdKlTtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "C69zrOgr3qopMtcszJ76rFAxPzVRKh2nXqp8NI+1RizRtK4z3LD2GLewZTIhLYUm36pBLimiYzSRMi83m6wSrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "xiyesRYqxy40qWS0RrNSs6WzirHErd+ybaw2tWM0vjJ/MeUuKBWys3evjSOzppyu/zG3qjM0aDRTryS0ACueLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "sCjTLM2nkTIItTusxzB3rjSoFjTnqA41VyYPLIKv/jMMrrS1T6wKKAgsfjRtMvQ0mDAxtLQsoDBVLcyxgREnMw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "1iv2sYMwSK2Dtiu0hSApMYaxTKc1sUwW1J/hMyS0qrIkrtsvXbGHs2AoozRhMSAzd6LeqnmtczUasAYuPTBzLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "vzH3pLwvOK7+sXI1xTG2Mg+yo4xHNRY0nrAUME2xVaInqqYw6imiJL4xtCNPLW0tSCk+sx4r6LVxsJgsJzSrtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "5qOorHYoNzAsH0GuIzNDNaKrNjCMtuEtnq5lsn6oyDJOrdstSLaGLtcpeCVcNBi0cjDwMvuwz7NSMM2u8a1rLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Ly8crgsYmzGSNL417LEZNoqocR0ns2yfXSveJCm0sicftKi0EzFWMcCxZDMus1qMsa9iM36mRixlrN+u6CVjLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "+yn6sduthiyEq1gWT64+pzcwgDCgsnQwjzYEM0kxAyiXKicuXLCynhUswzSfNtcofTTzp4Kvn6nps1Gx2bF8NA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "iDAsN7Ivay87K1elEyTZsPuqsy2uMh0zjiCPLS41Dy69KzWtv7J9sda0aiiHNCGyULUhs4Muxq0iq9UsJDBCqQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "1S7XHtuxJio2rUkuY7FMMDYmK6czKSkwOzSjKT2vNDWbuDivjbI8rQWn7bH5sWOyc7STqpSkDTKwsg0ssyzOrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "fC1IK9izxS10NZutJjLfKOQ1bi2gNtqis7LArZOk4y38rq4vHaoxskuviq8YtEA1xK2Nqo2sVTEeqLAydRR/sQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "HjGjMngsQjJ4NRUyW6bpJI0y4RSgNViy1i7dpl8tICl0NdapKDOMKyIqMS5JqXi0y6+fMPE1bSiHrmOyFqh9MA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "lCaALEeoNa/wr5CylKmILfqmNS+RsFax4bAXrLavnzEUtOCvs7EWMNMq3TIFML60w6sQOFmxuiy8riYla7F6tg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "vy1KLNmvnipPJFWy76zjs76t8jRaLmCsDagmtnoubTB8LOUsIi5jMaC1oLBOrXqtSbaHJTEs2CnitlWtm5hyLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "kqaZMcQlpDQbMimvpRqYqq0l1aWeL5Isw650LlOoNiewthk0GbaDrQItorCRtMGtnLApsGWtA61RtECp/zSeMw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "c6RGM2yvIzKdM00w/rQWLFoydyDqr2orSyfImt+xP6VxLN6sEzEtNDYnpLVasAGwGDCNp+20hTGKr5SqPDevKg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "Sa7brUej3a8hOBwywi2yswcuejCCsvW0SRxprWgw4LBjsbwpT6sArAQtba7lKSUtdrAwJhM1hjAOtFKn+7DStA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "wqxoq9Cuo6YHK9Kq5TYEq/orhK9lNFyszybuqGiyHTTZrscydTHwJIWy4zRLKTEvzjQ/roc0zqgOLxaxwSyINQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ETQ6sdYlOCT2NASmfK8xMfExdq6rr2KvmTTpsfi0Fi1/MsexJLCgNFgnH7F1K+atFLQIKQwwbzDZtEQ0Lqqgig==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "6K5SrxsvdrQFKFGw3LG7nD0wEbWRLAY1mStFs7MsCrb3Mn6WMrB4LwalSy3Pr5M1/a+CJOAqjrGjo5w0HrNzLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "bi+psD2xRaqpr1MqHTT/F6WsaLAOMCK0KK+umSO3CbN1rXOrjy5kLFcuarhXnOupQjK1LW0vyjL8rdgoLy8gMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "P7XMrluwdacctG6woS4Gp9+u3zREL5ydBCspqsIxJydQLW6ykTDmseio2rE1NeEyUKuHNDkzirWAMB0tKCZosg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "u6sLn6mxi5iDONy0vja/n4+n/61YLrcqtpvErkcwHiLdNA8vxCDaMWYu3C3Tq54sCLTTpFqu46dZr0ku0TMiKw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "fzDKNOWqnh9ToQaxS7TJsYw38qnlLOszuzE2LAwx76uYpCyrea4pKnWxBrQRsogoQLDjn5+wnqmkNqUwgjAHqg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ESz+qogwMLCDrz0wva/TsYwrkDP5LWgzqCpWrtCwE7BcMw0w0i6ENE6uC7SsMVi3byh7MNClmLKPLX+0ljH3Mg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "oi2pswe19bOHseGpfKDDLogx5C7+n5ausbYPoF22OCyRL18xujERsF2zTKyss4At3aa9Kz4rjyAuM58w3DIuLA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "8q1jrwAlcDFXMwyrty2qKRQtYLN7K5CylLetMCUmwyo9Lq6gOrPTNLcyIKyHtMoyhjBWpnCwXLKUNGophTCvMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "UjAAtCiv16+OqxKy/6uxLTouFDGYNFUu8jFisZo1JCsuMCY0tbCJrharF7VsLS8PBrXwrtCtGRwuMgc0fq8PtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "FLOJLlUxIi+RLmivcbQ6sAYsDSxEG6KyBqVZqK82FCotp5ywrTV/rU20fDKltEAkzrB6MZKqUiBjtIoqUTMGsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "wqndMuGzOzJILFegJbXoJpStpB0dKdUourHOLTSwrLb+rKU0d686sS6zGitBshItPKenNHMyeitBshW0a6tCsg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "8yseMtYvGDEbsZS1Cyj5pNysXqqILfiiui3TsPSwo64KuNcuw51brr+zjKT1qwe0QLI7sR6rX6sGrdO1+rPPrw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "t7EEtQsxgrBPLfmq76yrq3KvCrVZL7Y2kC6VMZ+vhrC9o5yw1LJctOGx/DD4LsIwBrEgpoSszSV3NR+tnCh7Mg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "XzFBn4sleCGjM9YzOi9HM9ixOzCIrtizHLG3s2KzwLQdKH2xsShInS2wqbaQMLuvD6m9Kzy0IbCrsAEzQq8krw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "kTJSLA6xYCJrnCsyUC9HMVS0+igCLJuspTTDtMSxMDH8tH8zbC5fqe0sMjIMs1atH7aiLg+w5KofKgciBSbmNA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "0jDGrq40mjDYrSQ02yyEM52xAqvwKAIrIKQCrEuqdrB7qsU07bR+MtS0qbWGo/QqsLHOrCUwqajFrdIo5jXxLg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ZC6vKUG1Jy08qnmwWizOqQsqZicArAwo3K97t28vwi1nMQsifatHsxunsq36MIQ1ZKCaL101BS4mNTs1iCdOnQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "RRxPNN8xPzDpp8SqKy+1ti8w2K8AMxIhnbDCtHq0Jy7tLDutDSv7L4s0FbDgqIst/DFyMv8wLi6tIgMvqrQNtA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "vZhRn6YqtDCwNDGyJB1GsDylt7Ynr+QtKjEuMFqw2yaSszsse6/+MPWnMiu8sVSkuDA5NKS0CbMTsy+2A63nrg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "wLBXsP8wX7GNqDsySigxKC+yNjHCsDs2dTSvLD8xFST6tXS0FzBBKyivMDHSsgyziTFCMrSwliynslKPbK69pQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "MTL7o5Cmu6xyLR4sRDMTspIxU7b8r+o0lCrTJ/+o/7U9mWmteSgjtOqzSrO5MbCrzTAzqcY0g6whrQMtQqbaMw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "A6ylMLOw3bQ6rIgvMrWfsbUonx9utt+yFiyTra8xHK8bKEQ27i6JpxExiTHaKGUztyizKLok4DT/MeQsty+Qrw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "G6uwNMEtyjMYMa+2eqgkNecyWCFXqjcwbLAWJLAwabUGIQopeas2KNcl16yqpte0yCwONh6w5Cmfr7Ywja2NKg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "b7BeM7e0yyhitJkqQK0Ory6lnygdrTgyyLS9q0Yqp7LSMR6gDR43qjMpMrTRqAyy9bK1Mhmh0rMaJOsvxS7MNw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "dzVZqKYreyekKI+xGqjvrKOvW7RILLm2t7RWqpOqiqzlNMqvFjDrsG4Wm6xksX8ob7DsLxC0xrLGrB2zSKy3NA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "uKz0KFKzLjMjNmg04abmrqIhyqybNKGvr6o7qvC0SysNtWkoojKuM8qx0yxeraEplbGAsGakNjJPs1CxPi7QsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "lp0SMCwaESwoItSpnjILo6Eya7WQtUKwyyScrJwkdDSwsCuslTI7J/0N6q8RLF8wKTRGLksfgTDHt+C0iKwvsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "CbQTsTqg7TKGMb4yhCwurEUod62QLMswjjNtslYw3rDctQisByKvJek1lS0wsNswkDQ5ovQhQzO+q7KvIK2zNQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "ximTqi2yjbRKtAcsNJ1/L/qsVLQss7avlzYYoI8xrxycK1kztKGts/ezCKctLzOyCiySKU8jkSyeMwk20yy0qA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "2aTUKTarXS8jq+Y13rRksUax3bG2MpEuHKEnMoumWihkuIMRjSbPsEywRx9ZLkqk6zBYshq1NqTjrRAmPy6psQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "6C2mpwWhOC+Qr6gxBKs9Kfgy+CxsM7MxNbZCLKEs6ja0Mqso1zAmrMKtGDQcrTWqPy6ANUqtly8qsZs0TLGMqg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "8aymqlwpTDSKGd+uxbM2JQWqjbZnLdsqKiqhsMSrli1kuAEmRqEEnVIldSk7sEg0NTA+sVErYapDNZOuBTPIMA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "+bPDMekpNK8QrTss3zCmsXUrnrB5pZCtZDUCrmw1XZsvsK0pQCo7JI2jbqi0r7KwxjLjtQk3j7B4L8ezI7F6rA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "3aR2pw60WLGJtJkt4zBLsiutwK0PsHu18LHJMrGqqzJiMoIwETDLNEgtYyaLrnK0uKc/Lf4wu7RhtLWwO63mHQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "GK0YLC2nGCN+tMoy5jZir/ctoLDcszehuCK+Ma8uUTAVLD0uBzOaIlW0mrFYsa+0ISaiKVix+bGpKMijmrNXNQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "krLWtUoooa/PNPsuDTSdMvceW7E2sNesL7KSskKzJ7M/JwWgZygbo/izarECrJUwnrV/rZyyJTACr1Uu2CkvMg==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "xTZfMemuoamfMNctHrSZr2OtR6hQsWo08KsKrXyhLjYEMOUwMTJmtWC0NaRABu2tSyiKM40o3KxcsAcuYTF+LA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "VjAxJkSxVLCjKYg1qLCCsaqoAzKFH+kmpTSSLaazd7LHKQ4unqOLtIKr/jOotMS0Sy9LNPGuESp6MBatdbDmMw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "6ClBql0zSSlBrtQwRa+urtot6DPdpWsvD5QTMngwFqlArI8xETCrMXy4f7IPsZ8iczNSsX+0frLrMC6sVTDUMQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "3zItoryw2KutLCisYqF5po22LK9ipyEzhSjQpvyzCrFvsxKtiCvUrPqpE7d+pxo0TTDTtDKxB63hKSkohDUZKA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "pBoKMIAttbJCr92mbLIxsS400jDysBm4MqtmrH+vbyytMJwvdzQmtMKyxy57LvWql7IAtHwm1iUStJmuKKkVsA==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "RLjypnO0p62QsZ2wVSICrEcxkCugsvSqXK49tsuuDbBELlorfqdysdscgK2LLdEtpCyurJw0Yq5cM02zOjHYLQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "mrCHsoIsybJ3MBSwn7bAK1qfJa7JNOiyWiHDMHCsESvms6+y8bBuMQ+2Z6Y7Lxmt4bQhL3YszaI3sDuzUKn1pw==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "IzMmr9KqnSNBsLKhwzAYtHqskTCFtbO1NiLzsEExkC84kKs017TRtWuvdyWBsmawDystom20tq6TqMatoqsqrQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "7LAXM6iom7AYMyK1hjSopqAz4bFhIYW0RaRGNIAwVbJktE2dDa1erCG0TatUrmSl4609rbUx06ioKOqnjTDdtQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 32,
+   "vector_f16_b64": "u6XTsHy1QzQPFBqw/a9PtYCwcTRyNKmu9KgOqjaoEaYEMXkwPC1rsnM2TTEIM4ow4zEQMFctoqt+LFMud5mwsQ==",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  }
+ ],
+ "content_hash": "sha256:31dfe50e8a9926e735d425d31a8d2c1cbf0aa68d27b748d2e7a943805db4098e"
+}

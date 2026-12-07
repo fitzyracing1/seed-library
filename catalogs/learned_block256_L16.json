@@ -1,0 +1,126 @@
+{
+ "format": "seed-library-catalog",
+ "version": 1,
+ "block": 256,
+ "meta": {
+  "kind": "learned",
+  "algorithm": "sign-invariant spherical k-means",
+  "seed": 0,
+  "iters": 40
+ },
+ "entries": [
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "4ayBnICulST7JRYrr6zHJhycSyjRoA6na6BBpr+hm6w/qeutKp3aIg0uAKhDqK0wmi44KDen1yjSnB6vwqYznOWn7K7YLY4sK616JUWs4rA5qFKtSqhkKhgnJCGkpbYpDSr3lgstBauTrIuVd5nWICSdfSqRq7WkCifAJncoVqiCJyWfsikOL0apDy11J3yi5aAoKc4uOq3EqemuuJkWKWGlKqbypLEgewKdJvQvuSpOpseowKwCL7srBCzzK3qiDK1RobKvgyyFKt8vByuFr0gtHCUrIS+tEa4/KqilpC0eoSYvJDAALKCqviXNJhUlSqkxrrWp5KzsrPGgsKZfqV0rzC1WnN8oGq1nFnkiS6HZL4moD6QyqaUh5pUbL2soQSSJLnynBiCupCOtIKcWrdgqKauyLBCtjSyJp0sZHK7oLnuu36YFrU4r9S7YJEOkwqz5JF4vlJUrre8tgCaDLNiwxahbkEGw9il9rZidNhyjrpqmjCxHJH+qzio3MB6tqqizLrImBC3gqnqoIa2aJGksA6puIbapuKhMpeauPqdmo0GfASc5rNulsakln/oiNLAaL2wbgKw/mD+toqQ1IjwmkSvBHZsagKW4rQ6t+aj2KZKvj6PpKrSouCkMKt4kC7Acoz+vvCiTJQSgZikzrzio3KwrrKwqX6reKG6vsa0=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "aCeXrCmiU65rnLYqO5lKLSopRSqcJLactax/qvGk26gyKXYvXCZ/sJ+kiyvurG4pCq+HJEIth6xZoJos3yeRKgGu2KBlJ2YrbK9aJm8czqjCqJWhSK1knoYoySY6KEkpl65vIp2omSNcqLIpXypYoHcl7imsp7elwSvuKf+hhK7qriSuYi5HHl0hmqmApE2nYR59K0yozaVtIc8gCStSqGQlia0JJy8sY6jcK7QoEjAzLp6pFKuQIkIusSzyo1mwkiNVrXsv3q5AGgiYUaEgKlIq5yMAIqumx6y1rs8sFi22owskdKSVqhYnAarRJu0hK65krjktPS2JKtAlSyMmLf2sbiyFsWssXiqIC2UsXiywqDOoCylIrTim8qtcriYMe6vBCCUtDqHpoNgo3K/ULfEgLqpIqyApA6vtpB2ujxiyrnqXEa3NKlChHbC2LacuZinyLKEfqKg6Jc8tdyzZpWYpsSWBrcOrdSyDJqWqnav/p3ukTRnQLkGrdazekQUpaSs3JAQpd6PnLCEsFyXmHpMqVLU6FX8pGKgkLGQSiCQWLPqwOSzGK5msDy18LKOroq7spCAgUCvOo/cqJSfjLs4hvCUyqhmm2iXOJvUnd6WAKtOiXSheLQ+lCS3hqCysECsIHTcliCbJqkAUxp5WqScp06lhJB8g4K7WKhQjpS8=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "HxIuoCWdb6VrIymlCxlWrCyrnar+IZWk46gGomutaKjgIpUoTSjRIAEwHadwJ62v6C58I1UvDCXeLkKiXy4HKGEmAqw0rjKqjajMrTSeByw7LaIsgqmzJH4nk69uqH8r5ieSJwqrrCwmqqGlSyzbrmKu4S4WqfOaviTQqiKlF6SQpvCoyCfErgat2yOOJQWsrKEqHWgpaSrtJBQtU60MrVMuDi7elf6ria38qwGfXq0lLZutjisLrJUmsqQbLPQu36b5oguhRqGsqvun4iCvKTOrNSAoJ3Ip7yrGrtsr7ZvYIjyl8KHuJYcmqCuHpkkhwSa+mNos2K8cGJOxwySlpj2qByKMKk0rhqxNKXklFLAurbsqmrAxJ+0pGKubKDyqXK+ap/8rlysWKJ8YZbHkqBEngCzdqjEtB61OLAkp/CbhIqOnpyzsKkSh0rCAqZWoii7OLzAo1SiFqZ6t5yR7oFIafanLLC8pnilGovEeRKU4LvEkKiMfsZUnCa2OLAwktSxepyOmwKg8LlEqW5QNp9kiBDDVLzUoOZ/eLPAkyyhOLUOkk60xpYWnwqTNKmowEqtPoAoqu6ppqxgtASX1qvUnuiNiKb0lFqiApESuOiS3p38vnC1ILKIpeKaErXmxvyqeLkik2qBeqt0p2aBwLSUuZy/nI0ctlyiAraih660=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "gihwsNSvW6tArc+JNCRaLuUs+SxaLb2tvahOLKSt9ywTJWAp2i33quGu6ylXqQ4jp6U0KhkwBKOhK4UtgC7pqtWkDy15KEgqxqWtLo+qKKdRIfEjJx9bLOWs6qTbqy+rx6hRrNSWXSh5qhcmFy1bpd4p0ClfLAwujKzeq06rTqKlLK8rAaxyLBKrt6eHLfWgLqjYLZkmbKmEICyqV6ltK4iqzKgsLSWqWKkkKSwrlaL1qvilLi2wJQosdS+mrL+lGqxeqwarRC4SF2+ssaYeId2biSYnKtisSKtkqjaxMaBfJiAdv6mzqMko/qCpJIcvly1QI68pe6UNrPmoN6d6rWMw0ChorskuNyjBrKAnJi/rn5UugRTKKEmspaz0Dremy5IdrVctRyyhKIYoZ6t5K+QklqkkrJMriawPoNWrEKyHJXYtOKkxpXygV6jNJlCrDyyWK/uu1azsKqktpR9+qhQs1ywcrc4oFDFGpd0kJirFJ1KtgCxlKW+m1ax2LFemSa3WLvwoxyeOLnEh5iyRLF2kLapJrUculqGElQ2tGSN4r58hcifeJbSliio4sOCu/yezrXywaK+HqWGpvKYRKFenAiP5rBstUyjepGwrmaZrqIcsYCy2IS+rzy0uq8cq8Sz4q1inZyqHKM8stx+cqPIjkawQmDiss60yqOUtnSw=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "ubATrNkrAqyfqAssgyyLKcCvGivSrv6vb6ikrV+llyKQqIeswKiGnZqfxCwfME6qKqFjMAKuCiZRqjCQFaQcp3QdWCEkrVuV6IZfJgevu60gKqSqmyjLqeUhdCjsk62i0K43HTsqkrDzqa4m0KzGmqwsWioDq4GpAx4tIbwu5hjcJtOvzqNOpYsydTHDrx4kkCugKNsmbKDRsDWqkKUBK24ow5KdJrshfC3oqDAq/i4fLdqn+Kb/rRowqydpLBushSztqY2iIK2boVIoUjE2rE6jCp8ZLOysJymZrPWe9y8jIcYuIpkVKPOWDSZuKdIodKv1JROWFDCKEmospa99qIgnSiwRCMEoEyk9rRgotquxoa+pEy52oSelXSRfJLiod6o/pMYWtqpEqY+q6KB9LFwtva0BrKqrNBpurCMqpixtoQis/qJLrFEdNqe7pEOkxyWnJYQn0alaqeGteCzfLPgqNi0sK+St2a5Hoy4fxqa2nZQsJCbPJzyqoCxoqUWolSSsqkgvpKuyqkqw86hqnXuoO6iopkiu+aoEKLwlbqfEqUmipqRNsfGjzahTKrmgjaUsp7kiKKkclgiqySnsLD4tb6KmqSai9iRmsCAHci7YqlsskKc5KJArDqgmKuCpJiijLNgj/i6ppXipNKQQpHqv9J6SLCagya18KMKsRqw=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "4CoOLAElaJ7vqJ2pmipAIjapjCQkJuYpsK1qoESuQqy3IdYk6irkJsSpNKcusFCg8aArKbwigx6MprMsAiu8qkylJq7tquEo7hsnIjUtxCw0rfutu6UdkW2pOSpmKBGjJrBGqJeqRS6eJKeprqaSK8gtpbCYqq2s/i4Hnoaboa3MrGknLaztJKkj4SxJLXuieBEJrCcqba4tsZWn+6uTrJEvlCkcIccvvCygJjKu9izkoautAiuGqoIoUSOVHH8rsyRyr9mo07A1JCUppCEYKB6ptaybIi6l867Drz6Z0KZRoeUdXKtWrDOuzag/LQeWNamupR0qlCVIqFCMFamLpUEeDCeGKWMg7awQqCEkNqW4J30lXiiXpxinZi2nrZ6uzJr+K3EmdyFKK16fKCdeER2opCtDqQquLShlrjethyYMsC8pBa1xrXCns5/TrjOwcaXWqi+vd6rOoSKyLiqKKu+n6oiDHSktXLBBoaoqBapysOsrPigwJjmkGaUMqm4tURxxrd4oyLDDGNcn3655lFKj7qbrGpuoUyxOKyYmGiVxsLasn6BTmbytwKSIqoStAZ6iqpSsgylDqSas7yx7Jz+wip/QI5okKymfpzAn6KY1pWAohCvnrdgp666hqOorhrISLAomTKQeJr2qahkaryWkPqy2HhAq6KU7qpstwyU=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "FKVyLEqsORdsmnghq6vQn1ob3B21mPqkFil7qb0r4yocrhUs4iz5qkopzS0lJdIZmxNCoymISSxaIy2qIaAsIzypPSY0pQ4rEicZKDOubKwCqnus37F9Lmmb4aHzKXStlKiyKP8uSqpJHwQg0yMjpE4d0ab+pEyWtbFlLLofrqc0KZkqCKwQpkwqXS1wrTUr2yTDnJ4sySiuqaKmBioPnZWuI6wMrHulfyWcmfqkvyQ2KECq062Lr9YqayoZGFirY62dskoo1apKo5CuYSsVsBitZyuwKgWoy5ujrqarEyPGqHWjNShyLfCxMSTfJTkldChuqnGodKtLq2Wp9yOmLFUtGyn2rvGaY7E9rqoaZ6/Jq3Atx6bwrMmrv60nqHKoFCZZJNinUSuFrUapdqWVrcsebayBqtWc1yUTqg0nBag5IZWqGagrpQ0tWa0xsEstUClRmlgtPSchKSittydyqYyseaTtpgGvF6jUslGsKywhqLOlYyzzrGKYUyPnJLKttai3pa6IIKsArzGwFqmWK2umga8MqPys153mI4GniKmaqZWubSXcKiushim5rMgdoKKgqBinzyufLCgmbq5iJacscSZBJMEvix0JmFwqNy40qICszaw5q+ifL6zQK7grfyIHotGpuiy2JlOkpZm1L5AtBijnJwmdXaKUsJan+aw=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "LC36pFspsayusGUvLKtbqJwmHRW/IA4tjCIhJbCe2atQG0kquaVNKuMkZK4qMGyspIqkp2UoJqr5L6csbigsrOOr3ZtGLWKplSm3IksizigtK+wRuCvOKc8s3iNQJ5ihVK66LTAoLKI9LIKtZCYtri6kjKohIe6uxazhK2kiRyy2LU+s/KGuKhqU4KmfrLUkRKs9sBCqGiB/rEgdbSPNLIws2yzTKyGvtBGwqVmw+KcbqRskWiZkKZwqBKx4qsMibS3XJDymY6VWp1+ccqhJLH2pZilHKIseGyzfJ06wNqGIpo0cIayPJL6sQyzqJmipmyi1pkUixZ8eq6omX59eLEyzKCAuoNwkd6iEKxklKqoSpgKqFKdXLqkv/SniJAeizCk7oBMsuilXLv8szSYSmeEseaqmqxkt/K3LIOUsZCzqpmUsP6lsLkcoi6JGpjgsWCYFr2kdtiokKviv+CKPqigvNSmurCgmJScMLCuhxiqlKMSvEBr5rY6slrAGJT6jjC61KF2pKiySIjaufijsrLafryc5pd+w+qVHJ7GrhhkbMK4sKKWgLqksJrH6FC0p5KCTLYspvydRsK6rOKSSH6Mqxq0bIr4feaysLDasDCyarUcueJ4rK4GtuZ7frxKrFp6rJPOA+aIeqS8txSuPqdAtzaRCrRojiiggqPkubas=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "rKS3KRSpEi+PrNmlmK8rqyWqyipHK40r9iiyraIuKCxDqJklmqgVqOUi4DAPLyooOS2iKMUpgChkLZquca3pLPggji9KLdIkgSi6pWCtfK1SKJElVaw1LOIWjqePqCgjfiySLeWqNbAkLYSryKOoKY0m4CLjJLwQxqqlqnEq1y5+LOAtr63nqWWsCrBirDuuvS1zKzwZPS5lLa8oLipRLH8mUyzAqRau5Kg4LAekYqhqKIgwDqXgrgusoxr6o2OrmCnhpSUsMS3+GEmspaszrJAv4SjMobWkZC0krjmktqyCoHisISrDLQGpW6G6qVGsXZwWFM+uUSzXKRas6aZfJNGds61CJGKnUqsurIAuO61uq2ypeKVvFhKfcaigqq6qnqzIqCWvyKXEpTyQCyb8LUseW6uLrkamQ62rqF0kZylZKEWuVyoZrAsu7icVpxMkkyl5LZctQKq1lCIgL58zJbMtrS1sKTysPqNHKliYRC4SnOksZh1iqDseyKCtrAquZS3LKIsYyBwbsLmqui6YrIutICv6qMmwbauLpZWoniyEJJaaTiqtJOKsMS4nLO+kKqlEHPOjFCycMJSrRCqGpc8tVahCraGU76ymLwgsJq9IKUUk151FqMkYNaxDqWWSJysnrbssMCmpKt6sviSRJwktGSyiKjWq5iMEqQGpyqo=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "QyQRsDOglK02rDwhx5bTJnwp/KufLKqpc7B0IU2nKSo1qpoouqrpJICsKq30raifPKZoJWUwfS4KL/0tzS7iIQeq0SmLKEYoAytVKAgbbCv1J1GcMq5UHC2j26FwqGiplK9OHXSrgy2hGjirGqgSJGUqxSQ3JHydyKSkrhmkxaxIpnookRu3pNgmp6NIMKCs2C3Sp4gnfqcMrLakpKl2JCWcCSk5JLGnPahdJWauIiwnGQaoJisNrrAtWipfpiMuFCzKphKoHawsrIepF6H+p+AofiYJlQ6sLK5nFv+ueaZYosKopq2FrHCn8S3VI+UnwSSqp9Epqi29rg6nHhKnrZAi+SzcKbElBagvrHkvQyDeLk0mZi61rBuudKUMqXAnTK2RJayl9iIjLJQjiS1rLCuSGydwrzKc9qq0p0mwnKIHrt8n+6efrsWvV5zRqNSuhC6glHquC6qXJVKsaTCOF/4ndi7UIIumzCigLr4o4xxorYEmhCqtLcynHayTKRMqVxwDr1st866JqPktN5x2Ks6q0a2Xq+0q4KsbLA+tVaz4rxSrICzrK5Ur1C2IrxiwXyh0rKKuGKBkrvetBKlLmcGsNiiKrFosrqZfqOirdq4iKKsszwvFjrsqIyQJrLyp2S6HLCsja6JHKzAsrKaSqRmkga0SK2OlW64Lp+8szS0=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "9K08KTWqMKwmMdQuySyOoeAkerHdmM8XcLHvq5moFqwvr5erAB24LwQdqS0frQkt+au0IaEqIC7rIVKlCKpPMGWtoCOaLzQtZazHLagsqCRRoiSqMahLMGEvlxtZJvws8aRsqHmZlazynjYiCDDZKNapbK3Im6Msbh50qqytF614rO2tjzDkoEqtmyw9qCiaL6pnJ8EYRS5WLBuwXx+Jos6sh7F4EwapI6rXoJEQkq0jLhSpzi+jGh6wmprdrE+emqwSp6avW7Abookm2aljJ1Eq8y3NL74swy98rK2vRiuwLx4tqarQrzuvKSr4KviwdSwsopicNCGiqKko3C9/JVAnVSxFpCAkorArrLMmu65zGH4qF6ieIUqfFSdGoiuljqjeHSep+K2DJdWoeShVq9gdnSWaquur0akFJLmltqxkLAagjCJ/q58qkK7cpUelcaZrKZ8mWZ1ZJCeg+iBireylGCDynyInFJltqf+p1KlVqXAhAyUMrIAreaRJLQijgyWmo2WlPqvVHPWjfCw3J5+mZ6S7qMOoyZ8yLDGmT6MaKRUrnKcxLYMqyiSTHT2stqwXmqmo8CiCKE0obi/Kp5kZASNMLg0prqlyqRooVqcqqvWsuqTHqRAghSbBJ/YgfaAipcsglRxuECaiiiQDnZEpE6cBpPcibqdpozCvSaI=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "Lq6spmErzCrPI1stoqQ/KCGqa6cqqmIpviDsqDwod6VlsPWqRSomp+idxivGq5Mke432sDGxTaiPKeGqd5iio4aoY60+pB4veC3AKNim/Koyqu6p2qwase0nKSt3LJQv7ixpKJahNyjSLxus7qkHGnIuTKn+KF6ps6Y2Jgkjfyy5sHom3SeFLBKpSairrrWdCCg8M1ic6qSnKBAmtChyKGupnKDko+0siSJvLFkqOC7tq3wsF60OrF0u+RgMJ/GoqSxpKW+tii8IKUcvmiWPrussWiPAKW8oKq/+Js4mVieWqHggti1WJuapUyUOKmazl7CBoj0mSC1YKewnMSmIpzgn3iIgpgqhaiNVo9Ic2Kfbp9Ok+Cl4qE8qELCtprivBS5gKqYsqygcpLMobCb9qOumSanIJcKpEzCDFDwf5a89HT2qlqf1JI0s+ijLqPCmZyjHqPsrvChhqx8qeiJ+LhCxLyr/rSyotbAyrP0kLaDzpFgleJojLcek0ilPJpghxrCBpFWpTyTlpnuse6erreSnB6tDqqWrm6YslakjOyykKtwqRSXFrM0obazbJk6iMp8wnRkkjxlPKUQtb5n8rF+eOSmSKCusoLDXLQKrpij0KOUlDKdHJyWpTSJ2KKsiJ65FLbMhDaPmoqwgBS0jrjocqaUyExMnmK6UojauPp8=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "FzCAo8Sl4CMPI3ybJKphJaeswaiULIGmZKmZqHSueKnVIgEjJiibLGahl7TsKRisGKMeFruoOyywIXAm46ZTKi+gaKzOqF4s7y4FqpIpFp5eJXcl8S5LGkCvDSeDloMk6qZiI3isoyM+r5Kiw6Xurukm4CmhqdGlKq3LAjusqKCxrviydaiFopyi1CBXLEawKaX9MBsubicJplAkta8uJXQpcykRncqjCBxUriMouaOZINioZy1nKHMowyuPJ0Enkh7AK3Wvpyy/r24tNCFkrM6nuyZDLjunFCh8JOcj4CY1ofWw8yUKqxsobiaxLl+sVhi+KhSafZ3np6EgZxtDrVGcJSfUKRalNyzcJ7CezCgMMY2ljKY1LbSadiUGnPamFx4BoAol6ykTn+GRvyqcpmeepS9RobiQq6suL4OqcCv5p26kDqTsmKOh8RUTK6GnJC3eJbusDqi2mbGccizqLBEqIi2vJQEoTasPsLScY6mqKWAs2itiKBWd1iEFqUMqXSe/K5ulMagQqWgrXhtMqIaffypElyOt8ytZJAgnJTEvnmAu7yy5rouoS6VdLT2qjy47IVOqvi0qHfsTN7B4GGSjRKCIqOaoc6zwrfyr+qnMKUkoaaYLFt0r/yZhqKWr8yS+KeczPqaxrRAgMCoqL5See6hYMkoocygRqW0mIyw=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "ty5gJ3OepyDJKNslzqyhmFQwB6bEL/GecqQTpFar9ZkMLiEpGymEnhQo3S0XJ1Wi1xSBKQMq1yLzoh8fyCqGqYgo1ikEIJorPC9mLBemQ6s0q2MwF6kuMCyQ2q6DrB6eaSmlLMCm1jDTJRcnTavrJm0k/R4kLZkwPTCxLJ2p5ariJ3GqH6wbsJqnsyOMnu0e1xdvqkkoCS3HLcWrrqwypSGrVq/LIl+pTCGDJ2quY6HgqUgoqipYpSYsfqQbpD0ebbBnqt2nnyjGLHwsj6mNKluspirLrC4ovaWOJ9cwRaYvJmGuaqulHkknDSiUIQWuRbB3MIssuZw8pHGt4KGXphUoJhMGqC8pejDupauloq0VqradkDH8LnujMCD/LwAciiC0rMokXY2Wq82omqjHLOmkRh/NobisfqzGKUIn7CyjLi2n26tELhommRlqENMrCCjKJ0Om/SrgpastM6OmLKCmEa0mJjulMiooq8igdCgSqJAnaiU0LS2q+CgYKCuo9K7jIq0uybAzpIkuby+fqyOvIyyXrAYpRp2BJdWhrK1ErGUgZC1cp9WqcCh6KKMgDiygJaMuHbDhqSqrba4Upw+sRCyAGzEmb6rWqz8sCK5JKemmN61yK/mrCiTiqGoqnh84K3EsGSyNL2ipWp15qMUsWqiMoxUjQCj6JrItBLA=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "1x5wmS0lKqBCLOuhfKpRLNqZKDCqpFqrka3bLGOs3KtoKA6pRilXquGlz65wp6+tEhoQMNSuyiqJKeEh3yusqpuYQhmnlCKtkyjFKPAp7pwqrjYeNqjwsAOwTa2mJnGqS6zJqKYuKSh+KjOgXy0Rr64kgCTmLYmlk5UkJeihpq2ALCOgMyiwnqesKSvwL2IkB6gOJfWiMa5aqHMogCmZrCqlHp7FnrOgzSwvKqkoFi5+smSm1igGLSQrAKkhKaUpHylQpQuubCdlqIau9yFKqIyqL6nnHRYneah9qPqtEyLeGiQbhiK7mias3iPzINMt/iiaIS4tGCdcKkMi0R18FScooilSkEYw8yQ5KdStNifmJEsoISzCqVAuqLE2KT0hMhkGjVErfiSiKwklCqYCIS0oZyrer3ElZSFNqNimrKRNKwImhqc3LT2oV6xAKGescqVnqwKmdaUGKYkrrqg4rtWumiqyrIop4S2MrI8l5iBgoC6p2JpBJDWl5CSOLrmoMbP/MMkmeKbCJKoehCsmK/8j9qwPLDCo2qpKKEutCKzuqPmuKCmnqNQoUasHpzyng4gkpAwhYbA4rhAvjilGMZgoq5dsoE8o7S7KLmkuSSxjJpMnRayqo9qoeSBGKCYtbqpTKFosCyeFrO8uIaElriOoLyObKyajLrN5rNmhASI=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 256,
+   "vector_f16_b64": "USTUqH8m2y1tJtIsp6COJL2p0iUdp54rDKsClk6ta61qrvWbWKxPJR4TkKzMrgEqIqm2LM6o+iUDJKgt7ydhobSfdK1DqHgsoiyUrBoug6nfLwyszbCRoKKx9ygrLFEi66t3qICoUyxkKvgxuqitJdYrLTJnKt6rLy0hqCodOq2FrU2kLCy4LL8ihhW2oVcpniXSJx0weK+TnIAd9iomq7wvqqXYKTIsLifwKHslujBwrFOeQKiNJrcvtKhOLcmk8S4fqVKq8K35J24ocJxHKYEqoSFlsDosKyqIqhgmiST5JW0t3yAYq36lmRO7JIEsGqzHoIUt2alknnItr6i4Ee2ahStFK7us2SChFnwk2ypPGx2iAypWq1iZdCoJrUYk5yi1Ddyh7Ks6qQEi96yyIuGjiqDurHimIaikG0+d4CiAqDGeIiigKSAwIyRsq0uqryhYqQ+wDK+Aq10eViwaIbasz6bxo9sRpa1XJGkskKzdma4jEaZULh2kvKQgqJ4g97A+qOwsVSwQqK6e/K4UqhMut6cgMDaqUSXqIysnpKtgrH6oUzBhJS4cYKjin9yuzS6WKFKqHyQ4qOwoWysNJoyuMCvepumpTatLqQar1x+nLpcoaK17L18wSiKmJ6apzq1mJySnZKUKqbOrky0AsGkmwh2+Ko4k1TCAJiGqjCs=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  }
+ ],
+ "content_hash": "sha256:18ebf47bcc9937f39f73899382530af7807e092ada08638f5f22f5f859e7ce0a"
+}

@@ -1,0 +1,163 @@
+{
+ "format": "seed-library-catalog",
+ "version": 1,
+ "block": 256,
+ "meta": {
+  "kind": "sweep-codebooks",
+  "setting": "0.09",
+  "source": "fitzyracing1/subbit-seeds"
+ },
+ "entries": [
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8804
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 1 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 942,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8781
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 2 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 499,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8764
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 3 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 944,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8761
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 4 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 1589,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8759
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 5 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 1218,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8746
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 6 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 1256,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8742
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 7 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 390,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8739
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 8 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 789,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8739
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 9 of setting 0.09"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 827,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "score": {
+    "metric": "test accuracy after scale fine-tune",
+    "value": 0.8739
+   },
+   "source": "fitzyracing1/subbit-seeds",
+   "note": "whole codebook, rank 10 of setting 0.09"
+  }
+ ],
+ "content_hash": "sha256:e27ba3d4b4cde806a739117359be16b100b7e1f198279d6c0fda0d2d896ae8d2"
+}
