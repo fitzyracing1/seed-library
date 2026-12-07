@@ -16,4 +16,4 @@ bench = ["matplotlib", "scikit-learn"]
 test = ["pytest"]
 
 [tool.setuptools]
-packages = ["subbit"]
+packages = ["seedlib", "subbit"]

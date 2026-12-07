@@ -1,0 +1,126 @@
+{
+ "format": "seed-library-catalog",
+ "version": 1,
+ "block": 64,
+ "meta": {
+  "kind": "learned",
+  "algorithm": "sign-invariant spherical k-means",
+  "seed": 0,
+  "iters": 40
+ },
+ "entries": [
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "Vy7DMX2qa61UrTC19qeNs0AxxCNdLA4xCi/pMNAttKgUKnApbq5DqyqyWKm2rjuw9CldMquocLEhsistr6qErSCdZB7SMBUsQCrlsXyzhKSTKJUwEzFjpYor7rCYMbuyHCFNrvav7i5kJoewc602rrQkgivGr/apEjLlsaswfC8=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "KbSlrn4pYbWALFimyq2rLQAtiLS5LcisCKkcMCEra7Eys4C0Zyy1rlqtUSSkr/ivVyO4sSCgSyoKqB2hNqE2MjeqtyzfKWmUaC9QFbMsyCUnKlowF6ybsL4uFa2MLqykI7EmKMyaBp8KJX8id6aJtBStOKrBLUotrLR8s72qfSk=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "qTWTrPWwnK82sA+xGbIWJAKvT66jsUgqH7A2IeYorS9tMEUyBiwCsE2wDrCOr1SymCfQMQUvYCxwqASv3ifzq2YwB6clJM2ySrCTrsqsui4eKxcu0DRIMEk0tqpwr6irjha5IyasRbHosWKpCi5WJQiw66xdKLelTqlkLbwbh6c=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "YTCGL6GwQTFvIb+vuCR2pOkwArP7MyorZiFNL2wpLzLeMawvubQQrJqpA6mQMX8tUK5rrT00na3SnyQqsrHDLI4pVSxRoUKwZyY4KWQv1jCSq/YxM6kQL86uLzFksIGtLjOJKJyx1aoOMfksKSrbK2WoP7DrLlyjuq+YKcWytq0=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "YqmKpeQzRK8ctBSxISuuId6tJbI4KkuzWivboLUnwK7vKJiuDyUSJYUwPq1GNoCuAiRaqDowJLF/L6Qs0DH4LUQtZStgrVGyUSwppySwjDElrGYZGi6jMHKpc7B+rUAs2qt9LRUukK98smmw4K0wsEGzI6TCLD+wZrFTE7UlPy0=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "YTB3JaAmtxxLMespiLG7Mc4tuqIHMHkuDqTKIBQq26shtlmpi7LRml2vpSQzpkIwvCw8pnKxe7LSLawtgqwSswyufrQBpY8nLyvFsskpI6Z9HNUzGi8CpvksvLEYrdktUKwaNQAxGClDsX8wLqiurrqpcZqHoZoreituL9Mm9yQ=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "IydGsRowTSLyE1utODGGrtWvzq6vrFcsAKp6LLgpsqzsKjewbrS4IyulGa79LOwxYiknsAC0+STOsgKtDKHTLxAscLEyMp6y2S+PL+iuNqvAJcIxdzH+sMKsRi3ZL0gtRDNYLtsujrTEpQ0xfaxhMtoolDFhKour3itkImWnwbA=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "ah0yKqqvWi3eLHUtISNNkdIx9rMgM6moLbTbLKmwWZwKsu8k/ZUIMdav269ItCsxUq3Xrd0x/yeBHHAbTTRPNI0oeCEMIFKqWS+BMLgtq7CWrJquIi0xMo+uU7E3LCivvKCmrEQkcCRitAwqFC+Wrkmruy0yKcYqFK5PKEKuJ7A=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "wan9MP+w3SrnqQito6bUsP6qsKyqJNqz47YWsF+pHKolMJerE7EoLo4ujSAaMGMvqKvtqfwpDLAEM0adgKAvsZsribNJKt21MK8oLPCpPbGJLSko7KdLs+OqFbFWpscsZK8oKXEl26yvqbWufi+8rfuxj614IboqNKl+KYCsXCM=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "uSoDK4Iwm64GrXQupKmNJSSxVLGFr/wqoqwiKkQtwqw6tNyszKgkMhAsFKr8rgixXKgZrrawm6SHspa0wCYjqAWpmKJDrIws1K8PrZmosbMhI4QwBaeLrRSw2jH9sWezoi5HqS00ia9tLDetH67vn6Yt4rIYMHiwb7KpqfQxMaY=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "1TDSrDYieapBpbCyRjKgLMqtbTHFMjKydKZOLLWyYqtELHWvkS74J/4iqCQoMTkxLK96H1ItlCWYrM+sHbSDJ5GuqiUQs1SmEbO0pqmzybCxow0uJbPjs6EsRCg5rR6xKiomMZurEyowIaotDKnhqPQqAC9lqioxYa8lqweyfbI=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "eTHmouyh564mKGmxSLDxMcIuVq2jKGOmbR6yqaUpjbH4MHAnuq1GMpKwDq6IsuuvF6LqJkwuvxaOMfAoiiags8QrQ7OoKCssszDHMoYkGiy1sdyspy4kq1WzOzLGKEQvy7UKrj2xg6qHEKizUa0ErMUseLA7nDqnI61RHXMpBa0=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "Iau2srkozbKcIpsvhzNxLLmsTS0nKrCt/7AGMvS0y7AHL+QcJyrjqxOwmbTOqmuubq/RKUQpPK8AqY8w0TPRnf2Yg7BgsG8hhK8IKL8w3ysHqeCqazCPrkGhcSsJp00sfrBVsyku8TAZsOwyxyoxruqsmyyQnqSoKSz/IpiwJLM=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "Xi0atiAkOJ/sqiqwc7JkrhExCzTFM5SwHi6pMDAztKcKMGUwW66HIT+iAKVeL4MxqKUgKMcx/jBBL00XKTD8sAEv6SksLZ4raq6ELkixQawUJLifSKW4MiQypq/GIlSwrrCzLFkk56hrKN2peC4iLvArLSjzLZ4wiS+rLCGsNLE=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "jDDNKn8nbilYsKGryzHwrPOsWjG+J3u0WaONq9ekOzNyr1+jlCaMrcWvNC74Mb2sw7CpFW8lajPUMbQqD63WKGqi8a6/sxgvtivWmyAvorEEH0oz8SoDrhutU7CSrtcpWy39q0k08SverDqu5izLHhIxbCjCNL6xljEAr6YuJqY=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  },
+  {
+   "kind": "vector",
+   "block": 64,
+   "vector_f16_b64": "3a5tL8ougiyFLR0nprDZri4x/jIoKxwmbDFiJUgoMDC9LdMsAqpjrVg0CSWyK10rOqrCMQSojbBFqaytHKDFsBQt6C5isCymDyqDNHWsHrRdLFoutC59r4mySaZ2JC6oWBuRJnwuIKU6sSctOy5XtnG0+h2jJwcqXC5BMcAhRRs=",
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "sign-invariant spherical k-means on trained MNIST MLP blocks"
+  }
+ ],
+ "content_hash": "sha256:4b9a4e008c074caf610b5e3a5c2de19c59d417a9a39e925488f82e4512f32ced"
+}

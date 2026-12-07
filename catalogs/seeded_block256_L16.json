@@ -1,0 +1,172 @@
+{
+ "format": "seed-library-catalog",
+ "version": 1,
+ "block": 256,
+ "meta": {
+  "kind": "seeded",
+  "base_seed": 407
+ },
+ "entries": [
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 0,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 1,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 2,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 3,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 4,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 5,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 6,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 7,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 8,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 9,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 10,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 11,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 12,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 13,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 14,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  },
+  {
+   "kind": "seed",
+   "block": 256,
+   "base_seed": 407,
+   "candidate": 15,
+   "seed_bits": 12,
+   "stage": 0,
+   "task": "mnist-mlp-784-256-128-10",
+   "source": "fitzyracing1/subbit-seeds (winning base_seed)"
+  }
+ ],
+ "content_hash": "sha256:adebc7feb7dcecedbfe7610a9e75d75e812ed00163679580588fb227d2b63765"
+}
